@@ -170,3 +170,21 @@ CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L
 ---
 
 > ⚠️ **Disclaimer:** This repository is for educational and authorized security research purposes only. Use responsibly.
+
+<!-- snailsploit-backlink:start -->
+
+---
+
+## 📚 Documentation & Author
+
+This project's full writeup, methodology, and related research lives at:
+
+**[https://snailsploit.com/advisories](https://snailsploit.com/advisories)**
+
+Created by **Kai Aizen** — independent offensive security researcher.
+
+[snailsploit.com](https://snailsploit.com) · [Research](https://snailsploit.com/research) · [Frameworks](https://snailsploit.com/frameworks) · [GitHub](https://github.com/SnailSploit) · [LinkedIn](https://linkedin.com/in/kaiaizen) · [ResearchGate](https://www.researchgate.net/profile/Kai-Aizen-2) · [X/Twitter](https://x.com/SnailSploit)
+
+> *Same attack. Different substrate.*
+
+<!-- snailsploit-backlink:end -->
